@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ateneo Enrollment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <div class="form-card">
+            <header>
+                <div class="brand">
+                    <div class="logo-mark">A</div>
+                    <div class="brand-text">
+                        <h1>Ateneo de Davao University</h1>
+                        <span>Law School Application</span>
+                    </div>
+                </div>
+            </header>
+
+            <form id="enrollmentForm">
+                <div class="section-title">
+                    <h2>Personal Information</h2>
+                    <p>Please fill out your details accurately.</p>
+                </div>
+
+                <div class="grid-container">
+
+                    <div class="input-group">
+                        <label>Student Type</label>
+                        <div class="select-wrapper">
+                            <select name="studentType" id="studentType">
+                                <option value="" disabled selected>Select Type</option>
+                                <option value="freshman">Freshman</option>
+                                <option value="transferee">Transferee</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Religion</label>
+                        <div class="select-wrapper">
+                            <select name="religion" id="religion">
+                                <option value="" disabled selected>Select Religion</option>
+                                <option value="rc">Roman Catholic</option>
+                                <option value="islam">Islam</option>
+                                <option value="christian">Christian</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Civil Status</label>
+                        <div class="select-wrapper">
+                            <select name="civilStatus" id="civilStatus">
+                                <option value="" disabled selected>Select Status</option>
+                                <option value="single">Single</option>
+                                <option value="married">Married</option>
+                                <option value="widowed">Widowed</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" name="firstName" id="firstName" placeholder="e.g. Juan">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Middle Name <span class="optional">(Optional)</span></label>
+                        <input type="text" name="middleName" id="middleName" placeholder="--">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Last Name</label>
+                        <input type="text" name="lastName" id="lastName" placeholder="e.g. Dela Cruz">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Suffix <span class="optional">(Optional)</span></label>
+                        <input type="text" name="suffix" id="suffix" placeholder="e.g. Jr.">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Contact Number</label>
+                        <input type="tel" name="contactNumber" id="contactNumber" placeholder="0912 345 6789">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Birthdate</label>
+                        <input type="date" name="birthdate" id="birthdate">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Sex</label>
+                        <div class="select-wrapper">
+                            <select name="sex" id="sex">
+                                <option value="" disabled selected>Select Sex</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width-mobile">
+                        <label>Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="juan@example.com">
+                    </div>
+
+                    <div class="input-group full-width-mobile">
+                        <label>Nationality</label>
+                        <input type="text" name="nationality" id="nationality" placeholder="Search nationality...">
+                    </div>
+                </div>
+
+                <div class="action-area">
+                    <button type="submit">Submit Application <span>&rarr;</span></button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
